@@ -1,0 +1,12 @@
+{
+  "서버구축": [
+    {
+      "question": "head에서 원하는 줄 수를 지정할 때 사용하는 형식은 무엇인가?",
+      "answer": "-숫자"
+    },
+    {
+      "question": "conf는 무엇의 줄임말인가?",
+      "answer": "configuration"
+    }
+  ]
+}
